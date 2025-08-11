@@ -1,0 +1,120 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+body {
+    background-image: url("https://lh3.googleusercontent.com/8Tiud9g_ZTxKuFq8OxCr2fJLOwMzA1ajIKeFiu8Ub11X9AImQ58WzVxyVd6KSNpG79ceaHuFT66aihceJFNIYrerNHtpMomB-UibKIdJcJx1=e365-w2880");
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    height: 100vh;
+    margin: 0;
+}
+
+.fundo{
+    
+}
+.menu{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 240px;
+    font-size: 50px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    
+}
+.logo{
+    height: 300px;
+    
+}
+.lista-pokemon{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 20px;
+    padding: 0;
+    margin: 20px;
+    list-style: none;
+}
+h3{
+    margin: 40px;
+    font-size: 72px;
+  background: -webkit-linear-gradient(#ecd81c, #e7651a);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.pokemon{
+    
+    border-radius: 10px;
+    gap: 10px;
+    .impokemon{
+        width: 80%;
+        display: flex;
+        justify-self: center;
+    }
+
+    p{
+        text-align: center;
+        font-size: 30px;
+        background: -webkit-linear-gradient(#7f16e0, #105ac9);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+}
+.water {
+    background: #2541f5;
+    background: linear-gradient(90deg,rgba(37, 65, 245, 1) 0%, rgba(34, 86, 199, 1) 35%, rgba(0, 178, 255, 1) 100%);
+}
+.fire{
+    background: #e00909;
+    background: linear-gradient(90deg,rgba(224, 9, 9, 1) 0%, rgba(209, 97, 17, 1) 80%, rgba(199, 157, 66, 1) 100%);
+}
+.grass{
+    background: #71fb3f;
+    background: radial-gradient(circle,rgba(113, 251, 63, 1) 50%, rgba(70, 252, 149, 1) 100%);
+}
+.electric{
+    background-color: #f8d030;
+}
+.psychic{
+    background-color: #f85888;
+}
+.ice{
+    background-color: #98d8d8;
+}
+.dragon{
+    background-color: #7038f8;
+}
+.dark{
+    background-color: #705848;
+}
+.normal{
+    background-color: #a8a878;
+}
+.fighting{
+    background-color: #903028;
+}
+.flying{
+    background-color: #a890f0;
+}
+.poison{
+    background-color: #a040a0;
+}
+.ground{
+    background-color: #e0c068;
+}
+.rock{
+    background-color: #b8a038;
+}
+.bug{
+    background-color: #a8b820;
+}
+.ghost{
+    background-color: #705898;
+}
+.steel{
+    background-color: #b8b8d0;
+}
+.fairy{
+    background-color: pink;
+}
